@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background: #151925;
+}
+
+/*Home*/
+
+header {
+  padding: 0 96px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 20dvh;
+}
+
+nav p {
+  font-family: "Outfit", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+nav ul {
+  display: flex;
+  gap: 65px;
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li a {
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+ul li a:hover {
+  color: #01eeff;
+}
+
+.home{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  height: 70dvh;
+  margin-bottom: 32px;
+}
+
+.conteudoHome {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.conteudoHome p:nth-of-type(1) {
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.conteudoHome p:nth-of-type(2) {
+  width: 614px;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-align: justify;
+}
+
+h1 {
+  color: #ffffff;
+  font-family: "Outfit", sans-serif;
+  font-size: 75px;
+  font-weight: 800;
+}
+
+img {
+  width: 414px;
+  height: 414px;
+}
+
+/* Seção Sobre*/
+.sobre {
+  background: #323846;
+}
+
+/*componentes da pagina*/
+/*Navbar*/
+.navbarHover {
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbarHover:hover {
+  color: #01eeff;
+}
+
+/*Botão*/
+.componentButton {
+  padding: 12px 24px;
+  border-radius: 14px;
+  border: none;
+  box-shadow: 0px 0px 10px 2px #01eeff;
+  background-color: #01eeff;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.componentButton:hover {
+  box-shadow: none;
+}
+
+/*Conteudo da seção serviços*/
+.conteudoServicos {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  padding: 72px 24px;
+  width: 400px;
+  border: 1px solid red;
+
+  h3 {
+    color: #ffffff;
+    font-family: "Inter", sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+  }
+
+  p {
+    color: #ffffff;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    text-align: justify;
+  }
+}
